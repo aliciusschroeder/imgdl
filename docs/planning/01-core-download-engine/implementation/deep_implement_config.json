@@ -1,0 +1,62 @@
+{
+  "plugin_root": "/home/alec/.claude/plugins/cache/piercelamb-plugins/deep-implement/0.2.0",
+  "sections_dir": "/home/alec/github-projects/project-m/rust/dl-images/planning/01-core-download-engine/sections",
+  "target_dir": "/home/alec/github-projects/project-m/rust/dl-images",
+  "state_dir": "/home/alec/github-projects/project-m/rust/dl-images/planning/01-core-download-engine/implementation",
+  "git_root": "/home/alec/github-projects/project-m",
+  "commit_style": "conventional",
+  "test_command": "uv run pytest",
+  "sections": [
+    "section-01-setup",
+    "section-02-dns",
+    "section-03-tls",
+    "section-04-output",
+    "section-05-pool",
+    "section-06-transport",
+    "section-07-orchestrator",
+    "section-08-integration"
+  ],
+  "sections_state": {
+    "section-01-setup": {
+      "status": "complete",
+      "commit_hash": "48ddd83"
+    },
+    "section-02-dns": {
+      "status": "complete",
+      "commit_hash": "cbe3935"
+    },
+    "section-03-tls": {
+      "status": "complete",
+      "commit_hash": "76c4dd1"
+    },
+    "section-04-output": {
+      "status": "complete",
+      "commit_hash": "3c3e547"
+    },
+    "section-05-pool": {
+      "status": "complete",
+      "commit_hash": "3cec0c6"
+    },
+    "section-06-transport": {
+      "status": "complete",
+      "commit_hash": "b22c37d"
+    },
+    "section-07-orchestrator": {
+      "status": "complete",
+      "commit_hash": "9c889f3"
+    },
+    "section-08-integration": {
+      "status": "complete",
+      "commit_hash": "a436d6b"
+    }
+  },
+  "pre_commit": {
+    "present": false,
+    "type": "none",
+    "config_file": null,
+    "native_hook": null,
+    "may_modify_files": false,
+    "detected_formatters": []
+  },
+  "created_at": "2026-02-13T12:40:49.602268+00:00"
+}

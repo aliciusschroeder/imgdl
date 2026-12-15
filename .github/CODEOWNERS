@@ -1,0 +1,6 @@
+*                       @aliciusschroeder
+
+# The three files where a mistake breaks every consumer's install.
+/pyproject.toml         @aliciusschroeder
+/Cargo.toml             @aliciusschroeder
+/.github/workflows/     @aliciusschroeder
